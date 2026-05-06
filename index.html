@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h1>For You ❤️</h1>
+  <p class="subtitle">Only open when you need me</p>
+
+  <div class="buttons">
+    <button onclick="showMessage('sad')">Open when sad</button>
+    <button onclick="showMessage('miss')">Miss me</button>
+    <button onclick="showMessage('sleep')">Can't sleep</button>
+    <button onclick="showMessage('love')">Need love</button>
+    <button onclick="showMessage('insecure')">Feeling insecure</button>
+    <button onclick="surprise()">Surprise me 💌</button>
+    <button onclick="toggleGame()">Play a game 🎮</button>
+  </div>
+
+  <div id="output"></div>
+
+  
+
+  <iframe style="border-radius:12px"
+  src="https://open.spotify.com/embed/track/4UHeLpCwPJjjDY6GOvJ18t?si=855e08387cf6456d"
+  width="300" height="152"
+  frameBorder="0"
+  allowfullscreen
+  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+
+  <!-- Game -->
+  <canvas id="gameCanvas" width="320" height="400"></canvas>
+  <p id="score"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
